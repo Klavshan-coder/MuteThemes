@@ -1,0 +1,11 @@
+name: MuteThemes
+version: '1.0'
+main: mutestudio.muteThemes.MuteThemes
+api-version: '1.21.11'
+load: POSTWORLD
+authors: [ klavshan ]
+softdepend: [PlaceholderAPI]
+commands:
+  mutethemes:
+    description: Команды
+    aliases: [theme, themes]
